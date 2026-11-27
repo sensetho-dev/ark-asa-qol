@@ -38,7 +38,7 @@ One more check while the server runs: Task Manager should show
 
 | Manager | Platform | Plugins | How |
 |---|---|---|---|
-| **[asa-manager](https://github.com/SensethO/asa-manager)** | Windows | **Yes** | Detects AsaApi and switches on its own. Logs *"AsaApi detected: launching via AsaApiLoader.exe"*. The only one that drives the 14 `qol.*` RCON commands from a UI. |
+| **[asa-manager](https://github.com/sensetho-dev/asa-manager)** | Windows | **Yes** | Detects AsaApi and switches on its own. Logs *"AsaApi detected: launching via AsaApiLoader.exe"*. The only one that drives the 14 `qol.*` RCON commands from a UI. |
 | **[AASM](https://arkascendedservermanager.com/asa-api-plugin-setup/)** | Windows, Linux | **Yes** | First-class support, **ASA-API** tab. Starts `AsaApiLoader.exe` instead of `ArkAscendedServer.exe`. Paid after a trial. |
 | **[AMP](https://discourse.cubecoders.com/t/ark-survival-ascended-guide/6738)** (CubeCoders) | Windows, Linux | **Yes** | *Configuration → Updates → Runtime Configuration*, then update the server. **Vendor's caveat**: on Windows, AMP can no longer track the process, so metrics become wrong. |
 | **[POK-manager](https://github.com/Acekorneya/Ark-Survival-Ascended-Server)** | Linux (Docker + Proton) | **Yes, with a caveat** | Installs AsaApi 2.03, SHA-256 verified, runs the loader under Wine. **Vendor's caveat**: *"custom plugins are unsupported and may fail under Wine"* — AsaQoL is one. Untested. |
@@ -84,6 +84,6 @@ qol.gamemode
 ```
 
 The Creatures, Players, Wild levels, Stacks and Strategic settings tabs belong
-to **[asa-manager](https://github.com/SensethO/asa-manager)**, which calls
+to **[asa-manager](https://github.com/sensetho-dev/asa-manager)**, which calls
 these commands and writes directly into
 `ArkApi\Plugins\AsaQoL\config.json`.

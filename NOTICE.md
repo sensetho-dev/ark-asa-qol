@@ -1,6 +1,6 @@
 # Licence — License
 
-**Required Notice: Copyright Sylvain Cassaro (SensethO) — https://github.com/SensethO/ark-asa-qol**
+**Required Notice: Copyright Sylvain Cassaro (SensethO) — https://github.com/sensetho-dev/ark-asa-qol**
 
 ## En francais
 
